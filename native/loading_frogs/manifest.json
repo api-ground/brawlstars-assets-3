@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "apkSha256": "6979200a35cb1aafd34037553b5ea80cbb3648de8641c9f45f5bd2778be2ca88",
+  "assetBuild": "70.647.1",
+  "apkManifestVersion": "70.648",
+  "theme": "Thunderfrogs",
+  "mapping": {
+    "scene": "sc/loading_frogs.sc",
+    "jingle": "sfx/frog_stars_loading_jingle_01.ogg"
+  },
+  "themesCsvSha256": "a405bec0f180326d92b205d91372f6ced87378b6218814344c5767acb816bb05",
+  "sourceSha256": "78b7cff8c346a06c21976548303f17bf740f4be670ecb722d84f06d839cde64a",
+  "jingleSha256": "b24094032493b1a4d1b2c26af4df9a164ea85d71e0103c316b05ceeeb7cd396f",
+  "graphSha256": "583757a44f66b3ae45df36c2cf225c202f648ec2a4d61d413818071adbc452a8",
+  "roots": {
+    "loading_screen": 80
+  },
+  "unresolved": [],
+  "files": {
+    "atlas-0.webp": {
+      "bytes": 1663696,
+      "sha256": "eb805c8b54b73023b5f0896ed427a3c86b367869c0cc231e73b073640de99f74"
+    },
+    "atlas-0-straight.webp": {
+      "bytes": 1661530,
+      "sha256": "70aa39227e42211d941945c7bd165db41c7ea658875896578ef561906aa21578"
+    },
+    "atlas-1.webp": {
+      "bytes": 6872,
+      "sha256": "d9e12e951c96d857aba23580f6f90578beca9a792d893a2011f172c65a1bd262"
+    },
+    "atlas-1-straight.webp": {
+      "bytes": 6400,
+      "sha256": "0bdb2be15c89748cb382b6810afb1db5b186e4095f3dd3b35c57135c043e46b1"
+    },
+    "frog_stars_loading_jingle_01.ogg": {
+      "bytes": 60408,
+      "sha256": "b24094032493b1a4d1b2c26af4df9a164ea85d71e0103c316b05ceeeb7cd396f"
+    },
+    "ui.json": {
+      "bytes": 140650,
+      "sha256": "583757a44f66b3ae45df36c2cf225c202f648ec2a4d61d413818071adbc452a8"
+    }
+  },
+  "atlasPixels": {
+    "0": {
+      "decodedPng": "research/native/thunderfrogs-loading/decoded/loading_frogs_002.png",
+      "decodedPngSha256": "d7fdb4f44c322fa907ed4ed412aa7b27f0526d37d9455963ad1aff46f24ea870",
+      "width": 1638,
+      "height": 1848,
+      "originalExportWebpSha256": "eb805c8b54b73023b5f0896ed427a3c86b367869c0cc231e73b073640de99f74",
+      "decodedPixelsMatchExport": true,
+      "straightAdapterSha256": "70aa39227e42211d941945c7bd165db41c7ea658875896578ef561906aa21578",
+      "rePremultiplyError": {
+        "max": 16,
+        "mean": 1.877525781702301e-05,
+        "samples": 8095761
+      }
+    },
+    "1": {
+      "decodedPng": "research/native/thunderfrogs-loading/decoded/loading_frogs_000.png",
+      "decodedPngSha256": "6c1894f9c0e52d1f51036784bb047de29fc8bc9412f953749b7f6538a1085f0b",
+      "width": 434,
+      "height": 488,
+      "originalExportWebpSha256": "d9e12e951c96d857aba23580f6f90578beca9a792d893a2011f172c65a1bd262",
+      "decodedPixelsMatchExport": true,
+      "straightAdapterSha256": "0bdb2be15c89748cb382b6810afb1db5b186e4095f3dd3b35c57135c043e46b1",
+      "rePremultiplyError": {
+        "max": 3,
+        "mean": 0.00029172401412243433,
+        "samples": 401064
+      }
+    }
+  },
+  "publicBytes": 3539556,
+  "publicBytesLimit": 52428800
+}
