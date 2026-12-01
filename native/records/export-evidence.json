@@ -1,0 +1,13 @@
+{
+  "source": "assets/sc/ui_achievements.sc",
+  "sourceSha256": "f6042f86059ba0918183f5f36bf56c93e8ef891351d760a589756fe265860e80",
+  "version": 5,
+  "exports": 20,
+  "clips": 179,
+  "shapes": 120,
+  "elements": 56374,
+  "matrices": 10635,
+  "colors": 984,
+  "unresolved": [],
+  "runtimeParityVerified": false
+}
