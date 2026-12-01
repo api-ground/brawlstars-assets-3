@@ -1,0 +1,102 @@
+{
+  "status": "source-preserving-tab-sprite-derivative",
+  "contentHash": "60ebfa1cd421290202723149ff496e631f6e827f04872da47a940ece4ff29b59",
+  "configId": "bazaar_tab_button_time_limited_3",
+  "runtimeGraphSha256": "de97c9e296861dafc7c74efa1acf59bca3c9ee918d8c40427345d05b5a7fde87",
+  "source": {
+    "apkSha256": "6979200a35cb1aafd34037553b5ea80cbb3648de8641c9f45f5bd2778be2ca88",
+    "package": "frogs/8545360c89389e38e1b46ccc49c888c0bd3c77e02fce5d4a1c65c91b6029764a",
+    "sourceScSha256": "4a4e2ef43823b7a2f950e28061ade34e125a0f66f7c2532dad15306f1aee2808",
+    "originalGraphSha256": "e8282f5d01264fd0634e3d54fb3d9757d0f720aba2ec9473cef14b1a815b24ad",
+    "root": "button_navi_shop",
+    "sourceGraphPreservedExceptSprites": true,
+    "sourceGraphSha256BeforeRasterInputTextureSubstitution": "e8282f5d01264fd0634e3d54fb3d9757d0f720aba2ec9473cef14b1a815b24ad"
+  },
+  "atlasInputs": [
+    {
+      "textureId": "0",
+      "premultiplied": {
+        "path": "/assets/native/shop_tab_buttons/frogs/8545360c89389e38e1b46ccc49c888c0bd3c77e02fce5d4a1c65c91b6029764a/atlas-0.webp",
+        "sha256": "303d3cbdbc5de9696893798ed7ec45778155afccbb764a0ee017e1e4f33e1b80"
+      },
+      "straightAlpha": {
+        "path": "/assets/native/shop_tab_buttons/frogs/8545360c89389e38e1b46ccc49c888c0bd3c77e02fce5d4a1c65c91b6029764a/atlas-0-straight.webp",
+        "sha256": "78581a41112e7aad4e40a6f6f462d0e4e8afb8921b8a7207c76a77fd80f0bb26"
+      },
+      "width": 246,
+      "height": 502
+    }
+  ],
+  "sampling": {
+    "scale": 2,
+    "straightAlphaInput": true,
+    "webpLossless": true,
+    "webpExact": false,
+    "transparentRgb": "webp-encoder-default; input outsidecoverage is rgba(0,0,0,0)"
+  },
+  "output": {
+    "graphPath": "/assets/native/shop_tab_button_sprites/frogs/60ebfa1cd421290202723149ff496e631f6e827f04872da47a940ece4ff29b59/ui.json",
+    "graphSha256": "de97c9e296861dafc7c74efa1acf59bca3c9ee918d8c40427345d05b5a7fde87",
+    "shapeCount": 12,
+    "spriteImageCount": 12,
+    "triangleCount": 91,
+    "scalingGridCount": 1,
+    "rasterScale": 2,
+    "rasterPixels": 188124,
+    "transparentPixelNonzeroRgbSamples": 0,
+    "assetFiles": {
+      "shapes/0.webp": {
+        "bytes": 1928,
+        "sha256": "c297770b33766b12641c020e3b621e69af1d3f3fe39c4bd6a3a362bdc0a9c463"
+      },
+      "shapes/1.webp": {
+        "bytes": 10236,
+        "sha256": "92d4455735afc841fecd0e90ad9ab7ddded97ee24034182855802ddf30bfbecf"
+      },
+      "shapes/10.webp": {
+        "bytes": 178,
+        "sha256": "4465ad989ac50c93d2ada488f90e9e1f5bf94dc27212d9d2f0970e7c91773861"
+      },
+      "shapes/11.webp": {
+        "bytes": 11760,
+        "sha256": "ad0e69f607e5a38cd36166677b1f962a6d49fe623c973b6174e8bf4ab1107ee4"
+      },
+      "shapes/2.webp": {
+        "bytes": 2714,
+        "sha256": "ffd9c96b3fefbd34c5b4f65c9217770b82176c5d11a01aef01d77abb7443344c"
+      },
+      "shapes/3.webp": {
+        "bytes": 2226,
+        "sha256": "e47b19c8573ca82209fe4bf30b04bbe702a0b6fe7588ee1540ff447fce6235ed"
+      },
+      "shapes/4.webp": {
+        "bytes": 718,
+        "sha256": "54a741becbbb7489764c31de0ae6f422a060f6b9feb74ef3be12dba257e8db38"
+      },
+      "shapes/5.webp": {
+        "bytes": 1338,
+        "sha256": "3b8067b4e2a21dc590dffc164cd69245834d085ffd4a6c2eca98606abd3efb26"
+      },
+      "shapes/6.webp": {
+        "bytes": 186,
+        "sha256": "366d2062251f56356a89ebcc729509ba160019f9c626d01a8b9f4973c81e7c36"
+      },
+      "shapes/7.webp": {
+        "bytes": 44,
+        "sha256": "ae7769a0b3914b55edbdb562b2e6abf2f6a3236d99d1fdd4c3b0cbb61ee9a996"
+      },
+      "shapes/8.webp": {
+        "bytes": 1382,
+        "sha256": "6ca38663986bbde79c64dd6956f66b3ef8517f92928bfc84dfee717c09813529"
+      },
+      "shapes/9.webp": {
+        "bytes": 14138,
+        "sha256": "a29a0dc1fa48e48c01c3a517a1d940dd074c9d4199f11d2537c04e8cca316ca9"
+      },
+      "ui.json": {
+        "bytes": 49681,
+        "sha256": "de97c9e296861dafc7c74efa1acf59bca3c9ee918d8c40427345d05b5a7fde87"
+      }
+    }
+  }
+}

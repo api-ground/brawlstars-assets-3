@@ -1,0 +1,218 @@
+{
+  "status": "immutable-source-backed-native-data-package",
+  "key": "miami",
+  "package": "shop_tab_buttons/miami/9698e67b5fb054c6444c818a3a934b855d75981c5888b78c5802b6c2bcd43daa",
+  "contentHash": "9698e67b5fb054c6444c818a3a934b855d75981c5888b78c5802b6c2bcd43daa",
+  "contentHashSeed": {
+    "key": "miami",
+    "root": "button_navi_shop",
+    "sourceScSha256": "05bb9ef3e67668c131de9b58c3e90895faedcc010aaabbbd217c38b81ae1a8ca",
+    "sourceUiSha256": "2a2bb44396a99615b559d989e4a1631683b18c442a49ecc64348c41533f5cfed",
+    "graphSha256WithRelativeAtlasPaths": "943dee3f73fd3e512a30eab34869dabffb6d986c77dfeec6b7ed8908e3666904",
+    "atlases": [
+      {
+        "index": 0,
+        "sha256": "1709c81ba303743ced08a9cf03728522e95e00c38cfe0f0a9cbdff01b0c45a28",
+        "bytes": 38622,
+        "decodedRgbaSha256": "9db76ea695e58d081a5ddc916fa58392292f433ab20b9139c6f7617559c38f62",
+        "unwrappedPayloadKtxSha256": "2aad8ae1305f39f1e2b028c556de21526415dcd7e49a09f6a760d0ff1a675ea5",
+        "straightAlphaSha256": "bc146bf5102b45052923794f904041ade28dca26b1f28de29e3002fc7f71ca59",
+        "straightAlphaBytes": 38120,
+        "straightAlphaMetrics": {
+          "webpSha256": "bc146bf5102b45052923794f904041ade28dca26b1f28de29e3002fc7f71ca59",
+          "webpBytes": 38120,
+          "losslessRoundTripOfConvertedPixels": true,
+          "formula": "alpha>0: min(255, floor((premultiplied*255 + alpha/2)/alpha)); alpha=0: RGB=0; alpha unchanged",
+          "rePremultiplyError": {
+            "max": 0,
+            "mean": 0.0,
+            "samples": 269298,
+            "sampleUnit": "RGB channels with nonzero alpha"
+          },
+          "transparentPixelCount": 33726,
+          "clampedRgbChannelCount": 0
+        }
+      }
+    ]
+  },
+  "ui": {
+    "path": "6a7f92bd-473a-4393-bd3a-90317ad687e2_bazaar_tab_button_season_miami.ui",
+    "sha256": "2a2bb44396a99615b559d989e4a1631683b18c442a49ecc64348c41533f5cfed",
+    "config": {
+      "id": "bazaar_tab_button_season",
+      "priority": 2,
+      "sc_file_source": "ChronosScFile",
+      "sc_file": "shop_tab_miami.sc",
+      "export_name": "button_navi_shop",
+      "copy_configs": [
+        "bazaar_tab_button_default"
+      ],
+      "bindings": {
+        "me": {
+          "path": ""
+        }
+      }
+    },
+    "sourceSc": "846d612c-721f-45db-8fac-b890d8042307_shop_tab_miami.sc",
+    "sourceScSha256": "05bb9ef3e67668c131de9b58c3e90895faedcc010aaabbbd217c38b81ae1a8ca",
+    "remoteScPath": "/data/user/0/com.supercell.brawlstars/cache/events/shop_tab_data/846d612c-721f-45db-8fac-b890d8042307_shop_tab_miami.sc",
+    "remoteScSha256": "05bb9ef3e67668c131de9b58c3e90895faedcc010aaabbbd217c38b81ae1a8ca",
+    "remoteUiPath": "/data/user/0/com.supercell.brawlstars/cache/events/shop_tab_data/6a7f92bd-473a-4393-bd3a-90317ad687e2_bazaar_tab_button_season_miami.ui",
+    "remoteUiSha256": "2a2bb44396a99615b559d989e4a1631683b18c442a49ecc64348c41533f5cfed"
+  },
+  "rootExport": "button_navi_shop",
+  "rootFrames": [
+    {
+      "label": "idle",
+      "index": 0,
+      "childIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "children": [
+        {
+          "id": 17,
+          "name": ""
+        },
+        {
+          "id": 1,
+          "name": ""
+        },
+        {
+          "id": 12,
+          "name": "txt"
+        },
+        {
+          "id": 32,
+          "name": "notification"
+        },
+        {
+          "id": 16,
+          "name": "hit_area"
+        },
+        {
+          "id": 35,
+          "name": ""
+        }
+      ]
+    },
+    {
+      "label": "ready",
+      "index": 1,
+      "childIndices": [
+        5,
+        1,
+        2,
+        3,
+        4
+      ],
+      "children": [
+        {
+          "id": 17,
+          "name": ""
+        },
+        {
+          "id": 1,
+          "name": ""
+        },
+        {
+          "id": 12,
+          "name": "txt"
+        },
+        {
+          "id": 32,
+          "name": "notification"
+        },
+        {
+          "id": 16,
+          "name": "hit_area"
+        },
+        {
+          "id": 35,
+          "name": ""
+        }
+      ]
+    }
+  ],
+  "reachable": {
+    "objects": 36,
+    "clips": 16,
+    "shapes": 12,
+    "texts": 5,
+    "modifiers": 3,
+    "textures": 1
+  },
+  "atlasProvenance": [
+    {
+      "index": 0,
+      "decodedPng": "shop_tab_miami_000.png",
+      "unwrappedPayloadOffset": 30216,
+      "unwrappedPayloadLength": 125060,
+      "unwrappedPayloadKtxSha256": "2aad8ae1305f39f1e2b028c556de21526415dcd7e49a09f6a760d0ff1a675ea5",
+      "decodedRgbaSha256": "9db76ea695e58d081a5ddc916fa58392292f433ab20b9139c6f7617559c38f62",
+      "width": 246,
+      "height": 502,
+      "webpSha256": "1709c81ba303743ced08a9cf03728522e95e00c38cfe0f0a9cbdff01b0c45a28",
+      "webpBytes": 38622,
+      "losslessRgbaRoundTrip": true,
+      "straightAlpha": {
+        "webpSha256": "bc146bf5102b45052923794f904041ade28dca26b1f28de29e3002fc7f71ca59",
+        "webpBytes": 38120,
+        "losslessRoundTripOfConvertedPixels": true,
+        "formula": "alpha>0: min(255, floor((premultiplied*255 + alpha/2)/alpha)); alpha=0: RGB=0; alpha unchanged",
+        "rePremultiplyError": {
+          "max": 0,
+          "mean": 0.0,
+          "samples": 269298,
+          "sampleUnit": "RGB channels with nonzero alpha"
+        },
+        "transparentPixelCount": 33726,
+        "clampedRgbChannelCount": 0
+      }
+    }
+  ],
+  "graph": {
+    "path": "shop_tab_buttons/miami/9698e67b5fb054c6444c818a3a934b855d75981c5888b78c5802b6c2bcd43daa/ui.json",
+    "sha256": "b12645cdec518f831a601ea53c5fc05a88535a487280046f40ab2587ee2d74a1",
+    "bytes": 47235
+  },
+  "renderedSourceFrames": [
+    {
+      "label": "idle",
+      "index": 0,
+      "path": "research/native/shop-background-current/native-tab-buttons/renders/miami/idle.png",
+      "sha256": "a7d6817c61c4a18237c42e1e8a44ef5eedb53ddd456cfd3afb2219ad3e73dfc7",
+      "size": [
+        185,
+        64
+      ],
+      "offset": [
+        -84.0,
+        -27.0
+      ]
+    },
+    {
+      "label": "ready",
+      "index": 1,
+      "path": "research/native/shop-background-current/native-tab-buttons/renders/miami/ready.png",
+      "sha256": "5de77e5d6b1afcc625258bb7822033b49b9cafa2f7cd63be3f04e131654c70fb",
+      "size": [
+        181,
+        65
+      ],
+      "offset": [
+        -75.0,
+        -27.0
+      ]
+    }
+  ],
+  "scope": {
+    "capturedCacheArtOnly": true,
+    "noRuntimeSelectionImplied": true,
+    "accountFreeNewFlagsAdded": false,
+    "note": "The source graph includes its authored notification art and empty text nodes. The four .ui configs contain no FREE/NEW account or offer flags; no such flags were added."
+  }
+}

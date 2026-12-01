@@ -1,0 +1,402 @@
+[
+  {
+    "blendMode": 0,
+    "constants": [
+      "CLIP_PLANE",
+      "DIFFUSE",
+      "LIGHTMAP",
+      "OPACITY",
+      "SPECULAR"
+    ],
+    "doubleSided": false,
+    "name": "character_opac_mat",
+    "shader": "uber",
+    "variables": {
+      "booleans": {
+        "animatedComplexMode": false,
+        "disableAnimatedOverride": false,
+        "enableAnimatedScreenSpace": false,
+        "enableFlattenOverride": false,
+        "enableGlow": false,
+        "enableGlowDirectional": false,
+        "enableGlowSpherical": false,
+        "enableHCFace": false,
+        "enableIngameScale": false,
+        "enableIngameVertexOffset": false,
+        "enableNormalOutline": false,
+        "enableOpacityAnimation": false,
+        "enableOpacityScreenSpace": false,
+        "enableSnapAngle": false,
+        "enableVertexAnimation": false,
+        "hasNormalOutline": false
+      },
+      "floatVectors": {
+        "ambient": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "clipPlane": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "colorize": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "colorizeTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "diffuse": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "emission": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "emissionTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "glowDir": [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "opacityTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "outlineColor": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "specular": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "stencilScaleOffset": [
+          2.0,
+          -2.0,
+          0.0,
+          2.0
+        ],
+        "stencilTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "floats": {
+        "glowIntensity": 1.0,
+        "glowSpeed": 1.0,
+        "glowSphericalSpeed": 1.0,
+        "glowWorldScale": 1.0,
+        "ingameScaleChange": 1.0,
+        "opacity": 0.50289,
+        "opacityTexSpeed": 0.0,
+        "outlineIngameMul": 2.0,
+        "outlineWidth": 0.0,
+        "screenSpaceTextureScale": 1.0,
+        "snapAngleIngame": 45.0,
+        "snapAngleLobby": 15.0,
+        "vertextAnimationDistance": 0.1
+      },
+      "textures": {
+        "diffuseTex": "sc3d/samurai_tex.sctx#repeat",
+        "lightmapDiffuse": "sc3d/menu_metal_diffuse_lightmap.sctx#repeat",
+        "lightmapSpecular": "sc3d/menu_metal_specular_lightmap.sctx#repeat",
+        "specularTex": "sc3d/samurai_tex.sctx#repeat"
+      }
+    }
+  },
+  {
+    "blendMode": 4,
+    "constants": [
+      "CLIP_PLANE",
+      "DIFFUSE",
+      "LIGHTMAP",
+      "SPECULAR"
+    ],
+    "doubleSided": false,
+    "name": "character_mat",
+    "shader": "uber",
+    "variables": {
+      "booleans": {
+        "animatedComplexMode": false,
+        "disableAnimatedOverride": false,
+        "enableAnimatedScreenSpace": false,
+        "enableFlattenOverride": false,
+        "enableGlow": false,
+        "enableGlowDirectional": false,
+        "enableGlowSpherical": false,
+        "enableHCFace": false,
+        "enableIngameScale": false,
+        "enableIngameVertexOffset": false,
+        "enableNormalOutline": false,
+        "enableOpacityAnimation": false,
+        "enableOpacityScreenSpace": false,
+        "enableSnapAngle": false,
+        "enableVertexAnimation": false,
+        "hasNormalOutline": false
+      },
+      "floatVectors": {
+        "ambient": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "clipPlane": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "colorize": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "colorizeTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "diffuse": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "emission": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "emissionTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "glowDir": [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "opacityTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "outlineColor": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "specular": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "stencilScaleOffset": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "stencilTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "floats": {
+        "glowIntensity": 1.0,
+        "glowSpeed": 1.0,
+        "glowSphericalSpeed": 1.0,
+        "glowWorldScale": 1.0,
+        "ingameScaleChange": 1.0,
+        "opacity": 1.0,
+        "opacityTexSpeed": 0.0,
+        "outlineIngameMul": 2.0,
+        "outlineWidth": 0.0,
+        "screenSpaceTextureScale": 1.0,
+        "snapAngleIngame": 45.0,
+        "snapAngleLobby": 15.0,
+        "vertextAnimationDistance": 0.1
+      },
+      "textures": {
+        "diffuseTex": "sc3d/samurai_tex.sctx#repeat",
+        "lightmapDiffuse": "sc3d/menu_diffuse_lightmap.sctx#repeat",
+        "lightmapSpecular": "sc3d/menu_specular_lightmap.sctx#repeat",
+        "specularTex": "sc3d/samurai_tex.sctx#repeat"
+      }
+    }
+  },
+  {
+    "blendMode": 4,
+    "constants": [
+      "CLIP_PLANE",
+      "DIFFUSE",
+      "LIGHTMAP",
+      "SPECULAR"
+    ],
+    "doubleSided": false,
+    "name": "character_metal_mat",
+    "shader": "uber",
+    "variables": {
+      "booleans": {
+        "animatedComplexMode": false,
+        "disableAnimatedOverride": false,
+        "enableAnimatedScreenSpace": false,
+        "enableFlattenOverride": false,
+        "enableGlow": false,
+        "enableGlowDirectional": false,
+        "enableGlowSpherical": false,
+        "enableHCFace": false,
+        "enableIngameScale": false,
+        "enableIngameVertexOffset": false,
+        "enableNormalOutline": false,
+        "enableOpacityAnimation": false,
+        "enableOpacityScreenSpace": false,
+        "enableSnapAngle": false,
+        "enableVertexAnimation": false,
+        "hasNormalOutline": false
+      },
+      "floatVectors": {
+        "ambient": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "clipPlane": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "colorize": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "colorizeTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "diffuse": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "emission": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "emissionTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "glowDir": [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "opacityTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "outlineColor": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "specular": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "stencilScaleOffset": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "stencilTex2D": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "floats": {
+        "glowIntensity": 1.0,
+        "glowSpeed": 1.0,
+        "glowSphericalSpeed": 1.0,
+        "glowWorldScale": 1.0,
+        "ingameScaleChange": 1.0,
+        "opacity": 1.0,
+        "opacityTexSpeed": 0.0,
+        "outlineIngameMul": 2.0,
+        "outlineWidth": 0.0,
+        "screenSpaceTextureScale": 1.0,
+        "snapAngleIngame": 45.0,
+        "snapAngleLobby": 15.0,
+        "vertextAnimationDistance": 0.1
+      },
+      "textures": {
+        "diffuseTex": "sc3d/samurai_tex.sctx#repeat",
+        "lightmapDiffuse": "sc3d/menu_metal_diffuse_lightmap.sctx#repeat",
+        "lightmapSpecular": "sc3d/menu_metal_specular_lightmap.sctx#repeat",
+        "specularTex": "sc3d/samurai_tex.sctx#repeat"
+      }
+    }
+  }
+]

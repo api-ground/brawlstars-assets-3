@@ -1,0 +1,218 @@
+{
+  "status": "immutable-source-backed-native-data-package",
+  "key": "blackfriday",
+  "package": "shop_tab_buttons/blackfriday/bbbc6158c6fb9491ecc9a1c3b1ec4f976bfafbd1fa2467834ef7c435de12809d",
+  "contentHash": "bbbc6158c6fb9491ecc9a1c3b1ec4f976bfafbd1fa2467834ef7c435de12809d",
+  "contentHashSeed": {
+    "key": "blackfriday",
+    "root": "button_navi_shop",
+    "sourceScSha256": "cbe7cb186891d5a1ee33fafe2c4fab04370361212ea48fbd35c3f9906005c2b7",
+    "sourceUiSha256": "bdbaadb56b72d881531b7251e9c85773532eea198b7a939df3d18b303f4539b0",
+    "graphSha256WithRelativeAtlasPaths": "7270fe8851639a133d38d8c46111628c58f1f040c0cc33354fd626f5ed337a0f",
+    "atlases": [
+      {
+        "index": 0,
+        "sha256": "eb2296f6779bcda8e08dc301ad712a8953919d64c6f918f58178ca8f879d66ef",
+        "bytes": 35208,
+        "decodedRgbaSha256": "57ba10e02e76b84676bb38341d0f0bc9c2a292de1a83217f0be1452794abff6e",
+        "unwrappedPayloadKtxSha256": "1484cc669534c81c843a82e86c1448dcef1f9026b2239d76070ca4f64a605172",
+        "straightAlphaSha256": "61c26e23f4d7682f8cfbf96e03b233c3441ea6ffd8804d160f8284bf6e575694",
+        "straightAlphaBytes": 37410,
+        "straightAlphaMetrics": {
+          "webpSha256": "61c26e23f4d7682f8cfbf96e03b233c3441ea6ffd8804d160f8284bf6e575694",
+          "webpBytes": 37410,
+          "losslessRoundTripOfConvertedPixels": true,
+          "formula": "alpha>0: min(255, floor((premultiplied*255 + alpha/2)/alpha)); alpha=0: RGB=0; alpha unchanged",
+          "rePremultiplyError": {
+            "max": 0,
+            "mean": 0.0,
+            "samples": 268761,
+            "sampleUnit": "RGB channels with nonzero alpha"
+          },
+          "transparentPixelCount": 24605,
+          "clampedRgbChannelCount": 0
+        }
+      }
+    ]
+  },
+  "ui": {
+    "path": "1d6f444b-79c0-4f40-bd86-e57068d27c32_bazaar_tab_button_time_limited_2_blackfriday.ui",
+    "sha256": "bdbaadb56b72d881531b7251e9c85773532eea198b7a939df3d18b303f4539b0",
+    "config": {
+      "id": "bazaar_tab_button_time_limited_2",
+      "priority": 2,
+      "sc_file_source": "ChronosScFile",
+      "sc_file": "shop_tab_blackfriday.sc",
+      "export_name": "button_navi_shop",
+      "copy_configs": [
+        "bazaar_tab_button_default"
+      ],
+      "bindings": {
+        "me": {
+          "path": ""
+        }
+      }
+    },
+    "sourceSc": "4450b138-dd10-41ae-bbb2-640870160ac8_shop_tab_blackfriday.sc",
+    "sourceScSha256": "cbe7cb186891d5a1ee33fafe2c4fab04370361212ea48fbd35c3f9906005c2b7",
+    "remoteScPath": "/data/user/0/com.supercell.brawlstars/cache/events/shop_tab_data/4450b138-dd10-41ae-bbb2-640870160ac8_shop_tab_blackfriday.sc",
+    "remoteScSha256": "cbe7cb186891d5a1ee33fafe2c4fab04370361212ea48fbd35c3f9906005c2b7",
+    "remoteUiPath": "/data/user/0/com.supercell.brawlstars/cache/events/shop_tab_data/1d6f444b-79c0-4f40-bd86-e57068d27c32_bazaar_tab_button_time_limited_2_blackfriday.ui",
+    "remoteUiSha256": "bdbaadb56b72d881531b7251e9c85773532eea198b7a939df3d18b303f4539b0"
+  },
+  "rootExport": "button_navi_shop",
+  "rootFrames": [
+    {
+      "label": "idle",
+      "index": 0,
+      "childIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "children": [
+        {
+          "id": 17,
+          "name": ""
+        },
+        {
+          "id": 1,
+          "name": ""
+        },
+        {
+          "id": 12,
+          "name": "txt"
+        },
+        {
+          "id": 32,
+          "name": "notification"
+        },
+        {
+          "id": 16,
+          "name": "hit_area"
+        },
+        {
+          "id": 35,
+          "name": ""
+        }
+      ]
+    },
+    {
+      "label": "ready",
+      "index": 1,
+      "childIndices": [
+        5,
+        1,
+        2,
+        3,
+        4
+      ],
+      "children": [
+        {
+          "id": 17,
+          "name": ""
+        },
+        {
+          "id": 1,
+          "name": ""
+        },
+        {
+          "id": 12,
+          "name": "txt"
+        },
+        {
+          "id": 32,
+          "name": "notification"
+        },
+        {
+          "id": 16,
+          "name": "hit_area"
+        },
+        {
+          "id": 35,
+          "name": ""
+        }
+      ]
+    }
+  ],
+  "reachable": {
+    "objects": 36,
+    "clips": 16,
+    "shapes": 12,
+    "texts": 5,
+    "modifiers": 3,
+    "textures": 1
+  },
+  "atlasProvenance": [
+    {
+      "index": 0,
+      "decodedPng": "shop_tab_blackfriday_000.png",
+      "unwrappedPayloadOffset": 30216,
+      "unwrappedPayloadLength": 114260,
+      "unwrappedPayloadKtxSha256": "1484cc669534c81c843a82e86c1448dcef1f9026b2239d76070ca4f64a605172",
+      "decodedRgbaSha256": "57ba10e02e76b84676bb38341d0f0bc9c2a292de1a83217f0be1452794abff6e",
+      "width": 244,
+      "height": 468,
+      "webpSha256": "eb2296f6779bcda8e08dc301ad712a8953919d64c6f918f58178ca8f879d66ef",
+      "webpBytes": 35208,
+      "losslessRgbaRoundTrip": true,
+      "straightAlpha": {
+        "webpSha256": "61c26e23f4d7682f8cfbf96e03b233c3441ea6ffd8804d160f8284bf6e575694",
+        "webpBytes": 37410,
+        "losslessRoundTripOfConvertedPixels": true,
+        "formula": "alpha>0: min(255, floor((premultiplied*255 + alpha/2)/alpha)); alpha=0: RGB=0; alpha unchanged",
+        "rePremultiplyError": {
+          "max": 0,
+          "mean": 0.0,
+          "samples": 268761,
+          "sampleUnit": "RGB channels with nonzero alpha"
+        },
+        "transparentPixelCount": 24605,
+        "clampedRgbChannelCount": 0
+      }
+    }
+  ],
+  "graph": {
+    "path": "shop_tab_buttons/blackfriday/bbbc6158c6fb9491ecc9a1c3b1ec4f976bfafbd1fa2467834ef7c435de12809d/ui.json",
+    "sha256": "b868f0bfabe2e22873c33fa51ee53f1eb120b4b237e6778bbce4b02cef54ff5e",
+    "bytes": 47392
+  },
+  "renderedSourceFrames": [
+    {
+      "label": "idle",
+      "index": 0,
+      "path": "research/native/shop-background-current/native-tab-buttons/renders/blackfriday/idle.png",
+      "sha256": "4ec427fd8445289e885e2531e33244733a199965084f62ec4bec48a2869d6408",
+      "size": [
+        185,
+        64
+      ],
+      "offset": [
+        -84.0,
+        -27.0
+      ]
+    },
+    {
+      "label": "ready",
+      "index": 1,
+      "path": "research/native/shop-background-current/native-tab-buttons/renders/blackfriday/ready.png",
+      "sha256": "d6fb3820ac8c8c1e2ec89094e3a2306d4159c0a51f8fd6573c2d83ca2a2db77a",
+      "size": [
+        181,
+        65
+      ],
+      "offset": [
+        -75.0,
+        -27.0
+      ]
+    }
+  ],
+  "scope": {
+    "capturedCacheArtOnly": true,
+    "noRuntimeSelectionImplied": true,
+    "accountFreeNewFlagsAdded": false,
+    "note": "The source graph includes its authored notification art and empty text nodes. The four .ui configs contain no FREE/NEW account or offer flags; no such flags were added."
+  }
+}
