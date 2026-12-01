@@ -1,0 +1,1241 @@
+{
+  "actor": {
+    "animationBindings": {
+      "attack": {
+        "clip": "attack",
+        "end": 28,
+        "field": "PrimarySkillRecoilAnim",
+        "file": "penny_turret_attack.glb",
+        "frameCount": 29,
+        "frameRate": 30.0,
+        "looping": false,
+        "poseOnly": false,
+        "reference": "ArtilleryTurretDefaultAttack",
+        "sourceEnd": -1,
+        "sourceRow": {
+          "AutoFadeMs": "50",
+          "EndFrame": "-1",
+          "FaceFreezeFrame": "",
+          "FadingTimeMs": "50",
+          "FileName": "penny_turret_attack.glb",
+          "Humanoid": "",
+          "Looping": "",
+          "Name": "ArtilleryTurretDefaultAttack",
+          "Priority": "4",
+          "Speed": "",
+          "StartFrame": "",
+          "TransitionInMs": "",
+          "TransitionOutMs": ""
+        },
+        "sourceStart": 0,
+        "sourceTiming": {
+          "AutoFadeMs": "50",
+          "FadingTimeMs": "50",
+          "TransitionInMs": "",
+          "TransitionOutMs": ""
+        },
+        "speed": 1,
+        "start": 0
+      },
+      "idle": {
+        "clip": "idle",
+        "end": 0,
+        "field": "IdleAnim",
+        "file": "penny_turret_idle.glb",
+        "frameCount": 1,
+        "frameRate": 0,
+        "looping": true,
+        "poseOnly": true,
+        "reference": "ArtilleryTurretDefaultIdle",
+        "sourceEnd": -1,
+        "sourceRow": {
+          "AutoFadeMs": "",
+          "EndFrame": "-1",
+          "FaceFreezeFrame": "",
+          "FadingTimeMs": "100",
+          "FileName": "penny_turret_idle.glb",
+          "Humanoid": "",
+          "Looping": "true",
+          "Name": "ArtilleryTurretDefaultIdle",
+          "Priority": "",
+          "Speed": "",
+          "StartFrame": "",
+          "TransitionInMs": "100",
+          "TransitionOutMs": "100"
+        },
+        "sourceStart": 0,
+        "sourceTiming": {
+          "AutoFadeMs": "",
+          "FadingTimeMs": "100",
+          "TransitionInMs": "100",
+          "TransitionOutMs": "100"
+        },
+        "speed": 1,
+        "start": 0
+      },
+      "spawn": {
+        "clip": "spawn",
+        "end": 35,
+        "field": "DeployAnim",
+        "file": "penny_turret_spawn.glb",
+        "frameCount": 39,
+        "frameRate": 30.0,
+        "looping": false,
+        "poseOnly": false,
+        "reference": "ArtilleryTurretDefaultSpawn",
+        "sourceEnd": 35,
+        "sourceRow": {
+          "AutoFadeMs": "100",
+          "EndFrame": "35",
+          "FaceFreezeFrame": "",
+          "FadingTimeMs": "100",
+          "FileName": "penny_turret_spawn.glb",
+          "Humanoid": "",
+          "Looping": "",
+          "Name": "ArtilleryTurretDefaultSpawn",
+          "Priority": "3",
+          "Speed": "",
+          "StartFrame": "",
+          "TransitionInMs": "",
+          "TransitionOutMs": ""
+        },
+        "sourceStart": 0,
+        "sourceTiming": {
+          "AutoFadeMs": "100",
+          "FadingTimeMs": "100",
+          "TransitionInMs": "",
+          "TransitionOutMs": ""
+        },
+        "speed": 1,
+        "start": 0
+      }
+    },
+    "animationPolicy": "TransitionInMs and TransitionOutMs are preserved only as source fields; no transition durations are inferred.",
+    "id": "ArtilleryDudeTurret",
+    "model": {
+      "animations": [
+        "idle",
+        "attack",
+        "spawn"
+      ],
+      "bytes": 376760,
+      "path": "model/penny-cannon.glb",
+      "sha256": "79eaa84c6f73819d21fa72680f7f54365f0a63f9340c168a506ef2f0380f5a37",
+      "url": "/assets/native/penny_cannon/model/penny-cannon.glb"
+    },
+    "nativeMaterialRecipe": {
+      "materials": [
+        {
+          "blendMode": 4,
+          "constants": [
+            "DIFFUSE",
+            "LIGHTMAP",
+            "SPECULAR"
+          ],
+          "doubleSided": false,
+          "name": "character_mat",
+          "shader": "uber",
+          "variables": {
+            "floatVectors": {
+              "ambient": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "clipPlane": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "colorize": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "colorizeTex2D": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "diffuse": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "emission": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "emissionTex2D": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "opacityTex2D": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "specular": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stencilScaleOffset": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stencilTex2D": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "floats": {
+              "opacity": 1.0
+            },
+            "textures": {
+              "diffuseTex": "sc3d/penny_tex.sctx#repeat",
+              "lightmapDiffuse": "sc3d/menu_diffuse_lightmap.sctx#repeat",
+              "lightmapSpecular": "sc3d/menu_specular_lightmap.sctx#repeat",
+              "specularTex": "sc3d/penny_tex.sctx#repeat"
+            }
+          }
+        },
+        {
+          "blendMode": 4,
+          "constants": [
+            "DIFFUSE",
+            "LIGHTMAP",
+            "SPECULAR"
+          ],
+          "doubleSided": false,
+          "name": "character_metal_mat",
+          "shader": "uber",
+          "variables": {
+            "floatVectors": {
+              "ambient": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "clipPlane": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "colorize": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "colorizeTex2D": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "diffuse": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "emission": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "emissionTex2D": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "opacityTex2D": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "specular": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "stencilScaleOffset": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "stencilTex2D": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "floats": {
+              "opacity": 1.0
+            },
+            "textures": {
+              "diffuseTex": "sc3d/penny_tex.sctx#repeat",
+              "lightmapDiffuse": "sc3d/menu_metal_diffuse_lightmap.sctx#repeat",
+              "lightmapSpecular": "sc3d/menu_metal_specular_lightmap.sctx#repeat",
+              "specularTex": "sc3d/penny_tex.sctx#repeat"
+            }
+          }
+        }
+      ],
+      "materialsManifest": {
+        "available": true,
+        "build": {
+          "sha": "da3625411bc9a15c661ab761f5e716cc4c8f9ff2",
+          "version": "70.647.1"
+        },
+        "sha256": "c8abbb3a0d874dc0c2c3aeb8b5ea5201e3fa0d359514c7c6b694777abeb51e82",
+        "url": "/assets/materials/manifest.json"
+      },
+      "skinOverrides": {
+        "conversion": {
+          "materialFile": "",
+          "skinDiffuseOverride": "penny_tex.sctx",
+          "skinSpecularTexture": "penny_tex.sctx"
+        },
+        "sourceSkin": {
+          "CustomShader": "",
+          "DiffuseTexture": "penny_tex.sctx",
+          "MaterialsFile": "",
+          "SpecularTexture": "penny_tex.sctx"
+        }
+      },
+      "source": "research/native/combat-summons/penny-cannon-assets/manifest.json:conversion.sourceMaterials",
+      "textures": {
+        "menu_diffuse_lightmap.sctx": {
+          "asset": {
+            "available": true,
+            "sha256": "f852c5860dcbba5fcf401fd14517f7f123a177b9a51ee4f6ad20fadfba89d059",
+            "url": "/assets/materials/f852c5860dcbba5fcf40.mtx"
+          },
+          "nativeMaterialLibrary": {
+            "path": "/assets/materials/f852c5860dcbba5fcf40.mtx",
+            "sha256": "f852c5860dcbba5fcf401fd14517f7f123a177b9a51ee4f6ad20fadfba89d059",
+            "source": "sc3d/menu_diffuse_lightmap.sctx",
+            "sourceSha256": "deeb173af999c7530db8162d4e821d3ffa3a87097c4cac280df3fc3850fdbc58",
+            "version": 1
+          },
+          "publicMaterialLibrary": {
+            "sha256": "f852c5860dcbba5fcf401fd14517f7f123a177b9a51ee4f6ad20fadfba89d059",
+            "url": "/assets/materials/f852c5860dcbba5fcf40.mtx",
+            "version": 1
+          },
+          "sourcePath": "assets/sc3d/menu_diffuse_lightmap.sctx",
+          "sourceSha256": "deeb173af999c7530db8162d4e821d3ffa3a87097c4cac280df3fc3850fdbc58"
+        },
+        "menu_metal_diffuse_lightmap.sctx": {
+          "asset": {
+            "available": true,
+            "sha256": "c77f08d31118134c7087c6ac7440508fcf1c7030de3f8bcf7cada1c5ecc67d95",
+            "url": "/assets/materials/c77f08d31118134c7087.mtx"
+          },
+          "nativeMaterialLibrary": {
+            "path": "/assets/materials/c77f08d31118134c7087.mtx",
+            "sha256": "c77f08d31118134c7087c6ac7440508fcf1c7030de3f8bcf7cada1c5ecc67d95",
+            "source": "sc3d/menu_metal_diffuse_lightmap.sctx",
+            "sourceSha256": "42226b1c7b29563276e0517f77736909cd1dda238c5d0811a6dfc496e2caa17c",
+            "version": 1
+          },
+          "publicMaterialLibrary": {
+            "sha256": "c77f08d31118134c7087c6ac7440508fcf1c7030de3f8bcf7cada1c5ecc67d95",
+            "url": "/assets/materials/c77f08d31118134c7087.mtx",
+            "version": 1
+          },
+          "sourcePath": "assets/sc3d/menu_metal_diffuse_lightmap.sctx",
+          "sourceSha256": "42226b1c7b29563276e0517f77736909cd1dda238c5d0811a6dfc496e2caa17c"
+        },
+        "menu_metal_specular_lightmap.sctx": {
+          "asset": {
+            "available": true,
+            "sha256": "f17721cfd0094f5549be3664a71f7467c18986fbd7bd4f651796768c4c52b1fa",
+            "url": "/assets/materials/f17721cfd0094f5549be.mtx"
+          },
+          "nativeMaterialLibrary": {
+            "path": "/assets/materials/f17721cfd0094f5549be.mtx",
+            "sha256": "f17721cfd0094f5549be3664a71f7467c18986fbd7bd4f651796768c4c52b1fa",
+            "source": "sc3d/menu_metal_specular_lightmap.sctx",
+            "sourceSha256": "c3f17391e93e7ca212f4648f0187f858d13095584068b17e0b0c34c4e8443ad2",
+            "version": 1
+          },
+          "publicMaterialLibrary": {
+            "sha256": "f17721cfd0094f5549be3664a71f7467c18986fbd7bd4f651796768c4c52b1fa",
+            "url": "/assets/materials/f17721cfd0094f5549be.mtx",
+            "version": 1
+          },
+          "sourcePath": "assets/sc3d/menu_metal_specular_lightmap.sctx",
+          "sourceSha256": "c3f17391e93e7ca212f4648f0187f858d13095584068b17e0b0c34c4e8443ad2"
+        },
+        "menu_specular_lightmap.sctx": {
+          "asset": {
+            "available": true,
+            "sha256": "805f01d534bd8608268ef41e079f1b71b60cfd18d08ebf45668aa4d3fab3afc0",
+            "url": "/assets/materials/805f01d534bd8608268e.mtx"
+          },
+          "nativeMaterialLibrary": {
+            "path": "/assets/materials/805f01d534bd8608268e.mtx",
+            "sha256": "805f01d534bd8608268ef41e079f1b71b60cfd18d08ebf45668aa4d3fab3afc0",
+            "source": "sc3d/menu_specular_lightmap.sctx",
+            "sourceSha256": "7c06a2fbd7b6a7dc123399ea323227eddb92cca2f2015f69969853e1aac1d846",
+            "version": 1
+          },
+          "publicMaterialLibrary": {
+            "sha256": "805f01d534bd8608268ef41e079f1b71b60cfd18d08ebf45668aa4d3fab3afc0",
+            "url": "/assets/materials/805f01d534bd8608268e.mtx",
+            "version": 1
+          },
+          "sourcePath": "assets/sc3d/menu_specular_lightmap.sctx",
+          "sourceSha256": "7c06a2fbd7b6a7dc123399ea323227eddb92cca2f2015f69969853e1aac1d846"
+        },
+        "penny_tex.sctx": {
+          "asset": {
+            "available": true,
+            "sha256": "e6fdee77aaa7f0e311a3dc21e1de671ecad6456bdba0188baa5b09ec577c01de",
+            "url": "/assets/materials/e6fdee77aaa7f0e311a3.mtx"
+          },
+          "nativeMaterialLibrary": {
+            "path": "/assets/materials/e6fdee77aaa7f0e311a3.mtx",
+            "sha256": "e6fdee77aaa7f0e311a3dc21e1de671ecad6456bdba0188baa5b09ec577c01de",
+            "source": "sc3d/penny_tex.sctx",
+            "sourceSha256": "b4f29224262b9453ae65598d9d95118666142d4871aaa945818ab3ccb1d9f57c",
+            "version": 1
+          },
+          "publicMaterialLibrary": {
+            "sha256": "e6fdee77aaa7f0e311a3dc21e1de671ecad6456bdba0188baa5b09ec577c01de",
+            "url": "/assets/materials/e6fdee77aaa7f0e311a3.mtx",
+            "version": 1
+          },
+          "sourcePath": "assets/sc3d/penny_tex.sctx",
+          "sourceSha256": "b4f29224262b9453ae65598d9d95118666142d4871aaa945818ab3ccb1d9f57c"
+        }
+      }
+    },
+    "skinId": "ArtilleryTurretDefault",
+    "sourceRows": {
+      "character": {
+        "AllowDeathEffectOverride": "",
+        "AltPet": "",
+        "AlwaysShowWithPet": "",
+        "AreaEffect": "",
+        "ArenaOverrideDmgBuff": "",
+        "ArenaOverrideMaxHpBuff": "",
+        "ArenaOverrideReloadBuff": "",
+        "ArenaOverrideSpeedBuff": "",
+        "AttackSoundVO": "",
+        "AttackStartEffectOffset": "35",
+        "AttackingWeaponScale": "160",
+        "AutoAttackBulletsPerShot": "2",
+        "AutoAttackDamage": "1200",
+        "AutoAttackMode": "",
+        "AutoAttackProjectile": "ArtilleryDudeTurretProjectile",
+        "AutoAttackProjectileSpread": "",
+        "AutoAttackRange": "40",
+        "AutoAttackSpeedMs": "3300",
+        "AutoAttackStartEffect": "penny_def_turret_atk",
+        "AutoAttackTicksBetweenBurstShots": "6",
+        "BattleIntroScale": "",
+        "BattleIntroXOffset": "",
+        "BattleIntroZOffset": "",
+        "BlueAdd": "",
+        "BlueExportName": "",
+        "BlueMul": "",
+        "BoneEffect1": "",
+        "BoneEffect2": "",
+        "BoneEffect3": "",
+        "BoneEffect4": "",
+        "BoneEffect5": "",
+        "BoneEffect6": "",
+        "BoneEffectUse1": "",
+        "BoneEffectUse2": "",
+        "BoneEffectUse3": "",
+        "BoneEffectUse4": "",
+        "BoneEffectUse5": "",
+        "BoneEffectUse6": "",
+        "BossModeUltiRate": "",
+        "BrawlerTrophyRewards": "",
+        "BuddyCharacter": "",
+        "CanWalkOverWater": "",
+        "CarryableType": "",
+        "ChargeUltiAutomatically": "",
+        "ChargeUltiFromDamage": "",
+        "ChargeUltiFromHealing": "",
+        "ClassArchetype": "",
+        "CollisionRadius": "120",
+        "CommonSetUpgradeBonus": "",
+        "Components": "",
+        "DeathAreaEffect": "",
+        "DeathEffect": "nuts_bolts_metal_explosion",
+        "DeathEffectOvercharged": "",
+        "DeathOverchargedAreaEffect": "",
+        "DeathSoundVO": "",
+        "DefaultSkin": "ArtilleryTurretDefault",
+        "DefenseRating": "",
+        "DelayTicksFirstAttack": "",
+        "DifferentFootstepOffset": "25",
+        "Disabled": "",
+        "DryFireEffect": "",
+        "EmblemExportName": "",
+        "EndScreenScale": "",
+        "ExtraMinions": "",
+        "FileName": "",
+        "FitToBoxScale": "243",
+        "FloorIndicatorScale": "",
+        "FlyingHeight": "",
+        "FootstepClip": "footstep",
+        "FootstepIntervalMS": "400",
+        "ForceAttackAnimationToEnd": "",
+        "GatchaScreenScale": "",
+        "GreenAdd": "",
+        "GreenMul": "",
+        "HealPercentChange": "",
+        "HealthBar": "Medium",
+        "HealthBarOffsetY": "-32",
+        "HealthBarScale": "",
+        "HealthPromilleLostPerSecond": "",
+        "HeroScreenEmoteX": "",
+        "HeroScreenEmoteY": "",
+        "HeroScreenScale": "180",
+        "HeroScreenXOffset": "1000",
+        "HeroScreenZOffset": "-1400",
+        "Hitpoints": "3400",
+        "HomeScreenScale": "",
+        "HumanoidSpecies": "",
+        "HyperMoveEffect": "",
+        "IconExportName": "",
+        "IconSWF": "",
+        "InLeadCelebrationSoundVO": "",
+        "InstanceID": "131",
+        "IsBossPet": "",
+        "IsExternalPet": "",
+        "IsNeutral": "",
+        "ItemName": "",
+        "KillCelebrationSoundVO": "",
+        "KillEffect": "",
+        "LifeTimeTicks": "",
+        "LockedForChronos": "",
+        "LoopedEffect": "",
+        "LoopedEffect2": "",
+        "LowPriorityTarget": "",
+        "ManualRotations": "",
+        "Mastery": "",
+        "MeleeAutoAttackSplashDamage": "",
+        "MeleeHitEffect": "",
+        "MoveEffect": "",
+        "MovementType": "",
+        "Name": "ArtilleryDudeTurret",
+        "OffenseRating": "",
+        "OrbitingAngularSpeed": "",
+        "OrbitingRadius": "",
+        "OutOfAmmoEffect": "",
+        "OverchargeChargeActiveMul": "",
+        "OverchargeChargeMul": "",
+        "OverchargeDamagePercent": "",
+        "OverchargePassiveChargeMul": "",
+        "OverchargeShieldPercent": "",
+        "OverchargeSpeedPercent": "",
+        "OverchargedAutoAttackProjectile": "ArtilleryDudeOverchargedTurretProjectile",
+        "OverchargedEffect": "artillerydudeturretoverchargeactive",
+        "OverchargedSpawnEffect": "penny_def_oc_ulti_spawn",
+        "OverchargedUltimateSkill": "",
+        "OverchargedUseDefaultSkin": "",
+        "Pet": "",
+        "PetAutoSpawnDelay": "",
+        "PetRotatable": "",
+        "PetSpawnCount": "",
+        "PowerLevelsSpeedBuff": "",
+        "PowerLevelsType": "",
+        "ProjectileStartZ": "150",
+        "RareSetUpgradeBonus": "",
+        "RecoilAmount": "",
+        "RedAdd": "",
+        "RedExportName": "",
+        "RedMul": "",
+        "RegeneratePerSecond": "",
+        "ReloadEffect": "",
+        "RetainPartialUltiUses": "",
+        "Scale": "116",
+        "SecondaryPet": "",
+        "ShadowExportName": "",
+        "ShadowScaleX": "75",
+        "ShadowScaleY": "75",
+        "ShadowSkew": "25",
+        "ShadowX": "",
+        "ShadowY": "",
+        "ShouldEncodePetStatus": "",
+        "ShowHealInBattleEnd": "",
+        "ShowPetInHeroScreen": "",
+        "SkipDeploy": "",
+        "SpawnEffect": "penny_def_ulti_spawn",
+        "SpecialEventType": "",
+        "SpecialEventType2": "",
+        "Speed": "",
+        "StartSoundVO": "",
+        "StatusEffect": "",
+        "StopMovementAfterMS": "",
+        "SuperRareSetUpgradeBonus": "",
+        "TID": "",
+        "TakeDamageEffect": "nuts_bolts_metal_small",
+        "TakeDamageSoundVO": "",
+        "Traits": "",
+        "TwoWeaponAttackEffectOffset": "",
+        "Type": "Minion_Building",
+        "UltiChargeInitial": "",
+        "UltiChargeMul": "1",
+        "UltiChargeUltiMul": "",
+        "UltiUses": "",
+        "UltimateSkill": "",
+        "UniqueProperty": "",
+        "UniquePropertyValue1": "",
+        "UniquePropertyValue2": "",
+        "UnlockVO": "",
+        "UnlockVOIndex": "",
+        "UseColorMod": "",
+        "UseThrowingLeftWeaponBoneScaling": "",
+        "UseThrowingRightWeaponBoneScaling": "",
+        "UseUltiSoundVO": "",
+        "UtilityRating": "",
+        "VideoLink": "",
+        "WaitMS": "",
+        "WaterFootstepEffect": "",
+        "WeaponSkill": ""
+      },
+      "skin": {
+        "BattleIntroVFX": "",
+        "BattleIntroXOffset": "",
+        "BattleIntroZOffset": "",
+        "Campaigns": "",
+        "CanDropWithoutBlingPrice": "",
+        "CatalogNewDaysAdjustment": "",
+        "CatalogPreRequirementSkin": "",
+        "CommunityCredit": "",
+        "Conf": "ArtilleryTurretDefault",
+        "CustomShader": "",
+        "DiffuseTexture": "penny_tex.sctx",
+        "DisableCatalogRelease": "",
+        "Disabled": "",
+        "DiscountPriceGems": "",
+        "DontSellInCatalog": "true",
+        "Features": "",
+        "IconOverrideExportName": "",
+        "IconOverrideSWF": "",
+        "LastChance": "",
+        "MasterSkin": "",
+        "MaterialsFile": "",
+        "Name": "ArtilleryTurretDefault",
+        "NotInCatalogTID": "",
+        "NotSoldInVault": "",
+        "ObtainType": "",
+        "ObtainTypeCN": "",
+        "OdditiesShopAvailability": "",
+        "OutlineShader": "",
+        "OverchargePetSkin": "",
+        "OverchargePetSkin2": "",
+        "PackOfferAnimOverride": "",
+        "PetSkin": "",
+        "PetSkin2": "",
+        "PreciseCollision": "",
+        "PriceBling": "",
+        "PriceClubCoins": "",
+        "PriceCoins": "",
+        "PriceGems": "",
+        "PriceStarPoints": "",
+        "ProgressionSkinBase": "",
+        "ProgressionSkinFinal": "",
+        "ProgressionSkinLevel": "",
+        "Rarity": "",
+        "ShopTID": "",
+        "SkinGroupId": "",
+        "SpecularTexture": "penny_tex.sctx",
+        "TID": "",
+        "UpdateNumber": ""
+      },
+      "skinConf": {
+        "AlternatingMainAttackEffect": "",
+        "AreaEffects": "",
+        "AreaEffectsOverchargedOnly": "",
+        "AttackBuildUpEffect": "",
+        "AttackBuildUpLoopEffect": "",
+        "AttackBuildUpMaxEffect": "",
+        "AttackLocksAttackAngle": "",
+        "AttackLoopEffect": "",
+        "AttackLoopEffect2": "",
+        "AttackSoundVO": "",
+        "BigHeroIconOverrideExportName": "",
+        "BigHeroIconOverrideSWF": "",
+        "BoneEffect1": "",
+        "BoneEffect2": "",
+        "BoneEffect3": "",
+        "BoneEffect4": "",
+        "BoneEffect5": "",
+        "BoneEffect6": "",
+        "BoneEffectUse1": "",
+        "BoneEffectUse2": "",
+        "BoneEffectUse3": "",
+        "BoneEffectUse4": "",
+        "BoneEffectUse5": "",
+        "BoneEffectUse6": "",
+        "BooleanAttributes": "",
+        "BossAutoAttackAnim": "",
+        "BossAutoAttackRecoilAnim": "",
+        "BossAutoAttackRecoilAnim2": "",
+        "BrawlPassPopupProfileAnim": "",
+        "BuddySwingAnim": "",
+        "BuddySwingFace": "",
+        "BuffEffect": "",
+        "Character": "ArtilleryDudeTurret",
+        "ChargeMoveAnim": "",
+        "ChargeMoveEffect": "",
+        "ChargedShotEffect": "",
+        "Components": "",
+        "CustomAnim1": "",
+        "CustomAnim1Face": "",
+        "CustomAnim2": "",
+        "CustomAnim2Face": "",
+        "CustomAnim3": "",
+        "CustomAnim3Face": "",
+        "CustomAnim4": "",
+        "CustomAnim4Face": "",
+        "CustomEffect1": "",
+        "CustomEffect2": "",
+        "CustomShaderOverride": "",
+        "DeathEffect": "",
+        "DeathSoundVO": "",
+        "DeployAnim": "ArtilleryTurretDefaultSpawn",
+        "DisableHeadRotation": "",
+        "EnterAnim": "",
+        "EnterEffect": "",
+        "EnvAnim": "ArtilleryIdle",
+        "ExitAnim": "",
+        "ExitEffect": "",
+        "FaceCoversWholeTexture": "",
+        "FaceScaledUpTexture": "",
+        "GachaOverrideAnim": "",
+        "GadgetActiveAnim": "",
+        "GadgetActiveAnim2": "",
+        "GadgetModel": "",
+        "GadgetRecoilAnim": "",
+        "GadgetRecoilAnim2": "",
+        "GroundedChargeMoveEffect": "",
+        "HappyAnim": "ArtilleryTurretDefaultSpawn",
+        "HappyEffect": "",
+        "HappyEnterAnim": "ArtilleryTurretDefaultIdle",
+        "HappyFace": "",
+        "HappyLoopAnim": "ArtilleryTurretDefaultIdle",
+        "HappyLoopFace": "",
+        "HeroScreenAnim": "ArtilleryTurretDefaultSpawn",
+        "HeroScreenEffect": "",
+        "HeroScreenFace": "",
+        "HeroScreenIdleAnim": "ArtilleryTurretDefaultIdle",
+        "HeroScreenIdleFace": "",
+        "HeroScreenLoopAnim": "ArtilleryTurretDefaultIdle",
+        "HeroScreenLoopFace": "",
+        "IdleAnim": "ArtilleryTurretDefaultIdle",
+        "IdleFace": "",
+        "InLeadCelebrationSoundVO": "",
+        "IntroAnim": "ArtilleryTurretDefaultIdle",
+        "IntroFace": "",
+        "Items": "",
+        "KillCelebrationSoundVO": "",
+        "KillEffect": "",
+        "LobbyAnim": "ArtilleryTurretDefaultSpawn",
+        "LobbyEffect": "",
+        "LobbyFace": "",
+        "LobbyLoopAnim": "ArtilleryTurretDefaultIdle",
+        "LobbyLoopEffect": "",
+        "LobbyLoopFace": "",
+        "LoopingEffect": "",
+        "MainAttackCastingEffects": "",
+        "MainAttackEffect": "",
+        "MainAttackEffect2": "",
+        "MainAttackEffect3": "",
+        "MainAttackEndEffects": "",
+        "MainAttackUseEffect": "",
+        "MainAttackUseEffect2": "",
+        "MeleeHitEffect": "",
+        "MirrorIntro": "",
+        "Model": "penny_turret_geo.glb",
+        "ModelCNOverride": "",
+        "MoveEffect": "",
+        "MoveEffect2": "",
+        "Name": "ArtilleryTurretDefault",
+        "OverchargedChargeMoveEffect": "",
+        "OverchargedCustomEffect1": "",
+        "OverchargedCustomEffect2": "",
+        "OverchargedMainAttackEffect": "",
+        "OverchargedMainAttackEffect2": "",
+        "OverchargedMainAttackEffect3": "",
+        "OverchargedMainAttackUseEffect": "",
+        "OverchargedMeleeHitEffect": "",
+        "OverchargedSecondarySkillAnim": "ArtilleryTurretDefaultIdle",
+        "OverchargedSpawnEffect": "",
+        "OverchargedStarPower1Effect": "",
+        "OverchargedStarPower2Effect": "",
+        "OverchargedUltiAttackEffect": "",
+        "OverchargedUltiAttackEffect2": "",
+        "OverchargedUltiAttackEffect3": "",
+        "OverchargedUltiChargeMoveEffect": "",
+        "OverchargedUltiLoopEffect": "",
+        "OverchargedUltiLoopEffect2": "",
+        "OverchargedUltiMeleeHitEffect": "",
+        "OverchargedUltiUseEffect": "",
+        "PetInSameSprite": "",
+        "PetrolEffect": "",
+        "PortraitCameraFile": "portrait_cam.glb",
+        "PrimarySkillAnim": "ArtilleryTurretDefaultIdle",
+        "PrimarySkillRecoilAnim": "ArtilleryTurretDefaultAttack",
+        "PrimarySkillRecoilAnim2": "",
+        "ProfileAnim": "ArtilleryTurretDefaultIdle",
+        "ProfileFace": "",
+        "Projectiles": "",
+        "ProjectilesOverchargeOnly": "",
+        "PushbackAnim": "ArtilleryTurretDefaultIdle",
+        "ReloadEffect": "",
+        "ReloadingAnim": "ArtilleryTurretDefaultIdle",
+        "SadAnim": "",
+        "SadEffect": "",
+        "SadEnterAnim": "ArtilleryTurretDefaultIdle",
+        "SadFace": "",
+        "SadLoopAnim": "ArtilleryTurretDefaultIdle",
+        "SadLoopFace": "",
+        "SecondarySkillAnim": "ArtilleryTurretDefaultIdle",
+        "SecondarySkillRecoilAnim": "ArtilleryTurretDefaultIdle",
+        "SecondarySkillRecoilAnim2": "",
+        "ShadowRealmEnterEffect": "",
+        "ShadowRealmExitEffect": "",
+        "ShadowRealmFrameEffect": "",
+        "ShieldEffect": "",
+        "ShopGroupProfileAnim": "",
+        "SignatureAnim": "",
+        "SignatureEffect": "",
+        "SignatureFace": "",
+        "Skills": "",
+        "SmallHeroIconOverrideExportName": "",
+        "SmallHeroIconOverrideSWF": "",
+        "SortOrder": "",
+        "SpawnEffect": "",
+        "SpawnedItemActiveEffect": "",
+        "SpawnedItemClip": "",
+        "SpawnedItemLoopingEffect": "",
+        "SpawnedItemReadyEffect": "",
+        "SpawnedItemStartClip": "",
+        "SpecialMaterialSetup": "",
+        "StarPower1Effect": "",
+        "StarPower2Effect": "",
+        "StarrRangeProfileAnim": "",
+        "StartSoundVO": "",
+        "StatusEffects": "",
+        "StillEffect": "",
+        "StillEffect2": "",
+        "SurpriseAnim": "",
+        "SurpriseAnimDelay": "",
+        "SurpriseAnimProbability": "",
+        "TakeDamageSoundVO": "",
+        "TransformAnim": "",
+        "TransformWhenOvercharged": "",
+        "UltiAttackEffect": "",
+        "UltiAttackEffect2": "",
+        "UltiAttackEffect3": "",
+        "UltiCastingEffects": "",
+        "UltiChargeMoveEffect": "",
+        "UltiEndEffects": "",
+        "UltiLocksAttackAngle": "",
+        "UltiLoopEffect": "",
+        "UltiLoopEffect2": "",
+        "UltiUseEffect": "",
+        "UnlockVO": "",
+        "UnlockVOIndex": "",
+        "UseBlueTextureInMenus": "",
+        "UseCustomShaderOnRotate": "",
+        "UseCustomShaderOnSceneTick": "",
+        "UseUltiSoundVO": "",
+        "WalkAnim": "ArtilleryTurretDefaultIdle",
+        "WalkFace": ""
+      }
+    }
+  },
+  "assetId": "penny_cannon",
+  "audioEvents": {
+    "Penny_turret_spawn": {
+      "file": {
+        "bytes": 8619,
+        "path": "audio/Penny_turret_spawn--30cdc9d704--marig_turret_spawn_01.ogg",
+        "sha256": "9cdefeb96e42c05700d55e87fca630cef8c7993d37bfd85ae502cb852ec84cc4",
+        "url": "/assets/native/penny_cannon/audio/Penny_turret_spawn--30cdc9d704--marig_turret_spawn_01.ogg"
+      },
+      "sourceAudio": {
+        "bytes": 8619,
+        "path": "assets/sfx/marig_turret_spawn_01.ogg",
+        "sha256": "9cdefeb96e42c05700d55e87fca630cef8c7993d37bfd85ae502cb852ec84cc4",
+        "sourcePath": "sfx/marig_turret_spawn_01.ogg"
+      },
+      "sourceCsv": {
+        "line": 3892,
+        "path": "assets/csv_client/sounds.csv",
+        "rawFields": {
+          "BackgroundFile": "",
+          "FileNames": "sfx/marig_turret_spawn_01.ogg",
+          "Loop": "",
+          "MaxPitch": "102",
+          "MaxRepeatMs": "",
+          "MaxVolume": "50",
+          "MaxVolumeScaleLimit": "",
+          "MaximumByType": "3",
+          "MinPitch": "98",
+          "MinVolume": "50",
+          "MovieClipFrameLabel": "",
+          "Name": "Penny_turret_spawn",
+          "NoSoundScaleLimit": "",
+          "PadEmpyToEndMs": "",
+          "PlayOutsideOfView": "",
+          "PlayVariationsInSequence": "",
+          "PlayVariationsInSequenceManualReset": "",
+          "Priority": "1",
+          "StartDelayMaxMs": "",
+          "StartDelayMinMs": ""
+        },
+        "rowEvidence": {
+          "bytes": 82,
+          "path": "Penny_turret_spawn.csv-rows.txt",
+          "sha256": "1aa99d917d7ea2c85e342bd5126917934113e72d327c224256f949bf9ca5e4bf"
+        },
+        "sha256": "d96ea4d68e9f1813744c4952269411223a40f69885fadedf9975321f45c8e411"
+      },
+      "sourceValidation": {
+        "channels": 1,
+        "decode": "passed",
+        "decodedFrames": 44121,
+        "decoder": "python-soundfile/libsndfile 0.13.1",
+        "durationSeconds": 1.0004761904761905,
+        "framingFlag": 1,
+        "oggHeader": "valid OggS page and Vorbis identification header",
+        "sampleRateHz": 44100,
+        "vorbisVersion": 0
+      }
+    },
+    "Wiz_barley_fireball_hit": {
+      "file": {
+        "bytes": 10068,
+        "path": "audio/Wiz_barley_fireball_hit--fabebbaee9--bar_fire_hit_01.ogg",
+        "sha256": "677b5d71bfaf82d460cdbfcabbf718f56812ca336ed0d6c186fe35a5e7d7c869",
+        "url": "/assets/native/penny_cannon/audio/Wiz_barley_fireball_hit--fabebbaee9--bar_fire_hit_01.ogg"
+      },
+      "sourceAudio": {
+        "bytes": 10068,
+        "path": "assets/sfx/bar_fire_hit_01.ogg",
+        "sha256": "677b5d71bfaf82d460cdbfcabbf718f56812ca336ed0d6c186fe35a5e7d7c869",
+        "sourcePath": "sfx/bar_fire_hit_01.ogg"
+      },
+      "sourceCsv": {
+        "line": 3887,
+        "path": "assets/csv_client/sounds.csv",
+        "rawFields": {
+          "BackgroundFile": "",
+          "FileNames": "sfx/bar_fire_hit_01.ogg",
+          "Loop": "",
+          "MaxPitch": "110",
+          "MaxRepeatMs": "",
+          "MaxVolume": "50",
+          "MaxVolumeScaleLimit": "",
+          "MaximumByType": "6",
+          "MinPitch": "90",
+          "MinVolume": "30",
+          "MovieClipFrameLabel": "",
+          "Name": "Wiz_barley_fireball_hit",
+          "NoSoundScaleLimit": "",
+          "PadEmpyToEndMs": "",
+          "PlayOutsideOfView": "",
+          "PlayVariationsInSequence": "",
+          "PlayVariationsInSequenceManualReset": "",
+          "Priority": "2",
+          "StartDelayMaxMs": "",
+          "StartDelayMinMs": ""
+        },
+        "rowEvidence": {
+          "bytes": 81,
+          "path": "Wiz_barley_fireball_hit.csv-rows.txt",
+          "sha256": "5ff40d1870407450cab07835e18315d8164f05aa46109c2e7d0f4397b5b06598"
+        },
+        "sha256": "d96ea4d68e9f1813744c4952269411223a40f69885fadedf9975321f45c8e411"
+      },
+      "sourceValidation": {
+        "channels": 1,
+        "decode": "passed",
+        "decodedFrames": 59466,
+        "decoder": "python-soundfile/libsndfile 0.13.1",
+        "durationSeconds": 1.34843537414966,
+        "framingFlag": 1,
+        "oggHeader": "valid OggS page and Vorbis identification header",
+        "sampleRateHz": 44100,
+        "vorbisVersion": 0
+      }
+    }
+  },
+  "build": {
+    "sha": "da3625411bc9a15c661ab761f5e716cc4c8f9ff2",
+    "version": "70.647.1"
+  },
+  "files": [
+    {
+      "bytes": 8619,
+      "path": "audio/Penny_turret_spawn--30cdc9d704--marig_turret_spawn_01.ogg",
+      "sha256": "9cdefeb96e42c05700d55e87fca630cef8c7993d37bfd85ae502cb852ec84cc4",
+      "url": "/assets/native/penny_cannon/audio/Penny_turret_spawn--30cdc9d704--marig_turret_spawn_01.ogg"
+    },
+    {
+      "bytes": 10068,
+      "path": "audio/Wiz_barley_fireball_hit--fabebbaee9--bar_fire_hit_01.ogg",
+      "sha256": "677b5d71bfaf82d460cdbfcabbf718f56812ca336ed0d6c186fe35a5e7d7c869",
+      "url": "/assets/native/penny_cannon/audio/Wiz_barley_fireball_hit--fabebbaee9--bar_fire_hit_01.ogg"
+    },
+    {
+      "bytes": 376760,
+      "path": "model/penny-cannon.glb",
+      "sha256": "79eaa84c6f73819d21fa72680f7f54365f0a63f9340c168a506ef2f0380f5a37",
+      "url": "/assets/native/penny_cannon/model/penny-cannon.glb"
+    },
+    {
+      "bytes": 25970,
+      "path": "normal/atlases/effects-000.png",
+      "sha256": "15248eee437a204827f02282603dc192db4c3d2952e313cf3857d2b03721cee0",
+      "url": "/assets/native/penny_cannon/normal/atlases/effects-000.png"
+    },
+    {
+      "bytes": 26945,
+      "path": "normal/atlases/effects_brawler-000.png",
+      "sha256": "ba55d6f1cfea2ceca1d564f5057fcf56fc42e191c794b5652ff6a0975ac60e01",
+      "url": "/assets/native/penny_cannon/normal/atlases/effects_brawler-000.png"
+    },
+    {
+      "bytes": 46237,
+      "path": "normal/graphs/effects.json",
+      "sha256": "5debef840814092fd45f03e0f6a44c8b42594849fffedc05dd0bca57c7e76e9b",
+      "url": "/assets/native/penny_cannon/normal/graphs/effects.json"
+    },
+    {
+      "bytes": 55946,
+      "path": "normal/graphs/effects_brawler.json",
+      "sha256": "388312f3473c1d09d88e277c93899bb9e368901dcf89edd45fdf523a24dbfc49",
+      "url": "/assets/native/penny_cannon/normal/graphs/effects_brawler.json"
+    }
+  ],
+  "limits": [
+    "Static source package only; no application boot registration or runtime consumer is installed.",
+    "Source Character/Skin/SkinConf rows and animation intervals are preserved verbatim. No turret scheduler, attack cadence, account state, or equipment behavior is inferred.",
+    "Normal projectile and pre-explosion display graphs are source-authentic; runtime rendering/timing parity is not asserted.",
+    "Audio OGGs are byte-identical source files. No event dispatch, volume/pitch conversion, or playback behavior is installed."
+  ],
+  "normalProjectile": {
+    "blue": {
+      "graph": "/assets/native/penny_cannon/normal/graphs/effects.json",
+      "id": 2023,
+      "sourceSC": "sc/effects.sc"
+    },
+    "preExplosionBlue": {
+      "graph": "/assets/native/penny_cannon/normal/graphs/effects_brawler.json",
+      "id": 63662,
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "preExplosionRed": {
+      "graph": "/assets/native/penny_cannon/normal/graphs/effects_brawler.json",
+      "id": 63661,
+      "sourceSC": "sc/effects_brawler.sc"
+    },
+    "preExplosionTargetAtlasUrls": [
+      "/assets/native/penny_cannon/normal/atlases/effects_brawler-000.png"
+    ],
+    "preExplosionTargetGraph": {
+      "bytes": 55946,
+      "path": "normal/graphs/effects_brawler.json",
+      "sha256": "388312f3473c1d09d88e277c93899bb9e368901dcf89edd45fdf523a24dbfc49",
+      "url": "/assets/native/penny_cannon/normal/graphs/effects_brawler.json"
+    },
+    "projectileAtlasUrls": [
+      "/assets/native/penny_cannon/normal/atlases/effects-000.png"
+    ],
+    "projectileGraph": {
+      "bytes": 46237,
+      "path": "normal/graphs/effects.json",
+      "sha256": "5debef840814092fd45f03e0f6a44c8b42594849fffedc05dd0bca57c7e76e9b",
+      "url": "/assets/native/penny_cannon/normal/graphs/effects.json"
+    },
+    "red": {
+      "graph": "/assets/native/penny_cannon/normal/graphs/effects.json",
+      "id": 2021,
+      "sourceSC": "sc/effects.sc"
+    }
+  },
+  "schemaVersion": 1,
+  "sourceEvidence": {
+    "apk": {
+      "path": "binaries/base.apk",
+      "sha256": "6979200a35cb1aafd34037553b5ea80cbb3648de8641c9f45f5bd2778be2ca88"
+    },
+    "audio": {
+      "events": {
+        "Penny_turret_spawn": {
+          "publicPath": "audio/Penny_turret_spawn--30cdc9d704--marig_turret_spawn_01.ogg",
+          "publicSha256": "9cdefeb96e42c05700d55e87fca630cef8c7993d37bfd85ae502cb852ec84cc4",
+          "sourceSha256": "9cdefeb96e42c05700d55e87fca630cef8c7993d37bfd85ae502cb852ec84cc4"
+        },
+        "Wiz_barley_fireball_hit": {
+          "publicPath": "audio/Wiz_barley_fireball_hit--fabebbaee9--bar_fire_hit_01.ogg",
+          "publicSha256": "677b5d71bfaf82d460cdbfcabbf718f56812ca336ed0d6c186fe35a5e7d7c869",
+          "sourceSha256": "677b5d71bfaf82d460cdbfcabbf718f56812ca336ed0d6c186fe35a5e7d7c869"
+        }
+      },
+      "manifest": {
+        "path": "research/native/combat-summons/penny-cannon-audio/manifest.json",
+        "sha256": "8fd2e5d7197925631eaf825aaf33510162663390eb294d2e4b611c1b2188a330"
+      },
+      "soundsCsv": {
+        "apkEntry": "assets/csv_client/sounds.csv",
+        "sha256": "d96ea4d68e9f1813744c4952269411223a40f69885fadedf9975321f45c8e411"
+      }
+    },
+    "build": {
+      "sha": "da3625411bc9a15c661ab761f5e716cc4c8f9ff2",
+      "version": "70.647.1"
+    },
+    "dependencies": {
+      "path": "research/native/combat-summons/penny-cannon-dependencies/dependencies.json",
+      "sha256": "66bef598fe68781522e07e811ad24c7a789329ea02437892432d8c04c69d8037"
+    },
+    "materials": {
+      "manifest": {
+        "path": "/assets/materials/manifest.json",
+        "sha256": "c8abbb3a0d874dc0c2c3aeb8b5ea5201e3fa0d359514c7c6b694777abeb51e82"
+      },
+      "reusedAssets": {
+        "menu_diffuse_lightmap.sctx": {
+          "sha256": "f852c5860dcbba5fcf401fd14517f7f123a177b9a51ee4f6ad20fadfba89d059",
+          "url": "/assets/materials/f852c5860dcbba5fcf40.mtx",
+          "version": 1
+        },
+        "menu_metal_diffuse_lightmap.sctx": {
+          "sha256": "c77f08d31118134c7087c6ac7440508fcf1c7030de3f8bcf7cada1c5ecc67d95",
+          "url": "/assets/materials/c77f08d31118134c7087.mtx",
+          "version": 1
+        },
+        "menu_metal_specular_lightmap.sctx": {
+          "sha256": "f17721cfd0094f5549be3664a71f7467c18986fbd7bd4f651796768c4c52b1fa",
+          "url": "/assets/materials/f17721cfd0094f5549be.mtx",
+          "version": 1
+        },
+        "menu_specular_lightmap.sctx": {
+          "sha256": "805f01d534bd8608268ef41e079f1b71b60cfd18d08ebf45668aa4d3fab3afc0",
+          "url": "/assets/materials/805f01d534bd8608268e.mtx",
+          "version": 1
+        },
+        "penny_tex.sctx": {
+          "sha256": "e6fdee77aaa7f0e311a3dc21e1de671ecad6456bdba0188baa5b09ec577c01de",
+          "url": "/assets/materials/e6fdee77aaa7f0e311a3.mtx",
+          "version": 1
+        }
+      }
+    },
+    "model": {
+      "manifest": {
+        "path": "research/native/combat-summons/penny-cannon-assets/manifest.json",
+        "sha256": "08bbf5288039c2b769f3970c5368c1003ebebdced3fe74e83585e2c9e4a39c3f"
+      },
+      "model": {
+        "bytes": 376760,
+        "sha256": "79eaa84c6f73819d21fa72680f7f54365f0a63f9340c168a506ef2f0380f5a37",
+        "sourcePath": "research/native/combat-summons/penny-cannon-assets/penny-cannon.glb"
+      },
+      "sourceRows": {
+        "bytes": 15327,
+        "path": "research/native/combat-summons/penny-cannon-assets/source-rows.json",
+        "sha256": "9bc7a0bb95154aa56a31e72710f773afe967a60084e5347064d1aafd5f89ef6f"
+      }
+    },
+    "normalGraphs": {
+      "manifest": {
+        "path": "research/native/combat-summons/penny-normal-projectile-assets/manifest.json",
+        "sha256": "1e106d22bb360b6cb1b092af35695a782cc9f163b47c6d36bab378747ffee069"
+      },
+      "roots": {
+        "cannon_projectile_blue": {
+          "graph": "/assets/native/penny_cannon/normal/graphs/effects.json",
+          "id": 2023,
+          "sourceSC": "sc/effects.sc"
+        },
+        "cannon_projectile_red": {
+          "graph": "/assets/native/penny_cannon/normal/graphs/effects.json",
+          "id": 2021,
+          "sourceSC": "sc/effects.sc"
+        },
+        "gadget_primo_meteor_target": {
+          "graph": "/assets/native/penny_cannon/normal/graphs/effects_brawler.json",
+          "id": 63662,
+          "sourceSC": "sc/effects_brawler.sc"
+        },
+        "gadget_primo_meteor_target_red": {
+          "graph": "/assets/native/penny_cannon/normal/graphs/effects_brawler.json",
+          "id": 63661,
+          "sourceSC": "sc/effects_brawler.sc"
+        }
+      },
+      "sources": {
+        "sc/effects.sc": "abb9323dba4a63c3431a9be5e3d954f12ea244c488a7664bbfb960a1fd11cfe1",
+        "sc/effects_brawler.sc": "98b2b4420df77ae7ce234795f979f364c9def72772fc7793c0e418b579e4c133"
+      }
+    },
+    "sourceTables": {
+      "assets/csv_client/animations.csv": {
+        "rows": [
+          "ArtilleryTurretDefaultAttack",
+          "ArtilleryTurretDefaultIdle",
+          "ArtilleryTurretDefaultSpawn"
+        ],
+        "sha256": "230d12483f5fad028f3c544477cb72f1cf62af612bd44e7830457824ce6944fd"
+      },
+      "assets/csv_logic/characters.csv": {
+        "rows": [
+          "ArtilleryDudeTurret"
+        ],
+        "sha256": "f906f8581cde98c790081355716e8a61aa9371c6a8014626f6303e969366ecc8"
+      },
+      "assets/csv_logic/skin_confs.csv": {
+        "rows": [
+          "ArtilleryTurretDefault"
+        ],
+        "sha256": "ce03dc571f0c06a78401021635a6c2dc4357cb9a1d72878fef3d91f7027f515a"
+      },
+      "assets/csv_logic/skins.csv": {
+        "rows": [
+          "ArtilleryTurretDefault"
+        ],
+        "sha256": "7e1660685ea08e8ec02b098eaf61158837aa5b8d707e2872414fece3a466f983"
+      }
+    }
+  },
+  "status": "standalone-static-assets-not-registered"
+}
